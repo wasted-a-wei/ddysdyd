@@ -1,0 +1,138 @@
+{
+	"textures": [
+		{
+			"image": "Ducksprites.png",
+			"size": {
+				"w": 15384,
+				"h": 11000
+			},
+			"sprites": [
+				{
+					"filename": "frame0000.png",
+					"region": {
+						"x": 0,
+						"y": 0,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "frame0001.png",
+					"region": {
+						"x": 4960,
+						"y": 0,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "frame0002.png",
+					"region": {
+						"x": 9920,
+						"y": 0,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "frame0003.png",
+					"region": {
+						"x": 0,
+						"y": 3508,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "frame0004.png",
+					"region": {
+						"x": 4960,
+						"y": 3508,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "frame0005.png",
+					"region": {
+						"x": 9920,
+						"y": 3508,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "frame0006.png",
+					"region": {
+						"x": 0,
+						"y": 7016,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "frame0007.png",
+					"region": {
+						"x": 4960,
+						"y": 7016,
+						"w": 4960,
+						"h": 3508
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:7c7554d6fcdbd36f115af7aa8a4bdd9e:f7ece3f1ef146021441433cb352ca046:260a7b4fef500a4bd15a14baf6414fa6$"
+	}
+}

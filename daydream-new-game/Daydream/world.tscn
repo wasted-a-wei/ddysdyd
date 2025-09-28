@@ -1,0 +1,583 @@
+[gd_scene load_steps=52 format=3 uid="uid://cnxqiisspx5ur"]
+
+[ext_resource type="PackedScene" uid="uid://busdccl81etry" path="res://Daydream/bricked_up_wall.tscn" id="1_cdhs2"]
+[ext_resource type="Texture2D" uid="uid://cuppgjop6i0kk" path="res://Sprites/bedroom.png" id="2_kgs54"]
+[ext_resource type="Texture2D" uid="uid://bl3qvd7rkpw7q" path="res://Sprites/OVEN.png" id="2_mmwut"]
+[ext_resource type="PackedScene" uid="uid://b57cgbmr8xhb" path="res://Daydream/spike.tscn" id="2_opyph"]
+[ext_resource type="PackedScene" uid="uid://b0vyajfagc3qy" path="res://Daydream/player.tscn" id="3_vigtw"]
+[ext_resource type="Script" uid="uid://cmc0o43xm3mdc" path="res://Daydream/player.gd" id="4_xv6sr"]
+[ext_resource type="PackedScene" uid="uid://bt6ivcplslp04" path="res://Daydream/staircase.tscn" id="5_dxmx1"]
+[ext_resource type="Texture2D" uid="uid://bd8cj8av68ikv" path="res://Sprites/images.png" id="6_iapc8"]
+[ext_resource type="PackedScene" uid="uid://dp3iixo6bi1br" path="res://Daydream/shelves.tscn" id="7_jxo6x"]
+[ext_resource type="Script" uid="uid://niuuc1nrdj0b" path="res://Daydream/spawn.gd" id="8_xv6sr"]
+[ext_resource type="Texture2D" uid="uid://d3s8rh7xs5f58" path="res://Sprites/grater.png" id="9_jxo6x"]
+[ext_resource type="Script" uid="uid://yjqerp1onoyf" path="res://Daydream/area_2d.gd" id="10_iapc8"]
+[ext_resource type="Texture2D" uid="uid://3mk4qg2nofke" path="res://Sprites/FLAGGGGGGGG.png" id="11_k120l"]
+[ext_resource type="Texture2D" uid="uid://1ylfb36hiddn" path="res://Sprites/CLOSED_FRIDGE.png" id="13_mmwut"]
+[ext_resource type="PackedScene" uid="uid://di7wc0u7b7sel" path="res://Daydream/floor.tscn" id="14_mmwut"]
+[ext_resource type="PackedScene" uid="uid://bg2lhv7132d41" path="res://Daydream/Spikes.tscn" id="15_k120l"]
+[ext_resource type="PackedScene" uid="uid://hu0lk4j2jrj8" path="res://Daydream/platform.tscn" id="16_6hjyn"]
+[ext_resource type="Texture2D" uid="uid://dcisy2giwf7m" path="res://Sprites/wasd or arrow keys to move.png" id="18_8b1tg"]
+[ext_resource type="Texture2D" uid="uid://dv4vwcbclak3u" path="res://Sprites/space to jump.png" id="19_fjb2l"]
+[ext_resource type="AudioStream" uid="uid://5bt6dv8qcfk0" path="res://Sprites/goosa nova short.wav" id="20_ixxdk"]
+
+[sub_resource type="GDScript" id="GDScript_xv6sr"]
+script/source = "extends Node2D
+
+#@onready var marker_2d: Marker2D = $Marker2D
+#func _ready() -> void:
+#	for player in get_tree().get_nodes_in_group(\"player\"):
+#		player.respawned.connect(_on_player_respawned.bind(player))
+	
+#func _on_player_respawned(player):
+#	player.global_position = marker_2d.global_position
+#func _process(delta: float) -> void:
+#	pass
+"
+
+[sub_resource type="QuadMesh" id="QuadMesh_jxo6x"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_koesc"]
+size = Vector2(100, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_on2es"]
+size = Vector2(100, 100)
+
+[sub_resource type="QuadMesh" id="QuadMesh_opyph"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vigtw"]
+size = Vector2(25.375, 22.337502)
+
+[sub_resource type="QuadMesh" id="QuadMesh_k120l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jxo6x"]
+size = Vector2(9.146667, 8.333335)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mmwut"]
+radius = 18.501081
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_jxo6x"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_iapc8"]
+
+[sub_resource type="GDScript" id="GDScript_iapc8"]
+script/source = "extends MeshInstance2D
+
+
+
+func _on_spawn_body_entered(body: Node2D) -> void:
+	if body.is_in_group(\"player\") : 
+		queue_free()
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vigtw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dxmx1"]
+
+[sub_resource type="GDScript" id="GDScript_dxmx1"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_6hjyn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k120l"]
+size = Vector2(27.519999, 36.68)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6hjyn"]
+size = Vector2(26.259998, 0.6499996)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8b1tg"]
+size = Vector2(640.5, 4176.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_54vuk"]
+size = Vector2(1906.75, 2966)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fjb2l"]
+size = Vector2(4132.5, 286)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ixxdk"]
+size = Vector2(345.25, 1796)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_55mrw"]
+size = Vector2(1510, 514)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kgs54"]
+size = Vector2(1330, 263)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fecja"]
+size = Vector2(220.80017, 70.39995)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sheoj"]
+size = Vector2(1311, 89)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bgvm5"]
+size = Vector2(751, 103)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nx4o4"]
+size = Vector2(248.5, 2018)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r4vmp"]
+size = Vector2(1185.5, 1473.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vf84a"]
+size = Vector2(793, 941)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_010h7"]
+size = Vector2(5131, 2150)
+
+[node name="World" type="Node2D"]
+position = Vector2(11, 3)
+script = SubResource("GDScript_xv6sr")
+
+[node name="bricked up wall3" parent="." instance=ExtResource("1_cdhs2")]
+position = Vector2(5432.0005, 2570)
+
+[node name="bricked up wall5" parent="." instance=ExtResource("1_cdhs2")]
+position = Vector2(5447, -3430.0002)
+
+[node name="bricked up wall" parent="." instance=ExtResource("1_cdhs2")]
+position = Vector2(-6553.0005, -3427.0002)
+
+[node name="bricked up wall2" parent="." instance=ExtResource("1_cdhs2")]
+position = Vector2(-553, -3427)
+
+[node name="bricked up wall4" parent="." instance=ExtResource("1_cdhs2")]
+position = Vector2(-553, 2572)
+
+[node name="bricked up wall6" parent="." instance=ExtResource("1_cdhs2")]
+position = Vector2(-6553.0005, 2573)
+
+[node name="Bedroom" type="Sprite2D" parent="."]
+position = Vector2(17643.002, -4561)
+scale = Vector2(9.701906, 13.536133)
+texture = ExtResource("2_kgs54")
+
+[node name="oven" type="StaticBody2D" parent="."]
+position = Vector2(0, -7)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="oven"]
+position = Vector2(3863, -712.79)
+rotation = 3.1415927
+scale = Vector2(-3890, 4370.488)
+mesh = SubResource("QuadMesh_jxo6x")
+texture = ExtResource("2_mmwut")
+
+[node name="Nails_Spikes" parent="." instance=ExtResource("2_opyph")]
+position = Vector2(1742, -1591)
+rotation = 1.5707964
+
+[node name="Nails_Spikes2" parent="." instance=ExtResource("2_opyph")]
+position = Vector2(1942, -2029)
+rotation = -1.5707964
+
+[node name="Nails_Spikes3" parent="." instance=ExtResource("2_opyph")]
+position = Vector2(1904, -1126)
+rotation = -1.5707964
+
+[node name="Nails_Spikes4" parent="." instance=ExtResource("2_opyph")]
+position = Vector2(1763, -2406)
+rotation = 1.5707964
+
+[node name="Nails_Spikes5" parent="." instance=ExtResource("2_opyph")]
+position = Vector2(1632, -752)
+rotation = 1.5707964
+
+[node name="Nails_Spikes6" parent="." instance=ExtResource("2_opyph")]
+position = Vector2(2208, -2765)
+rotation = 6.2831855
+
+[node name="player" parent="." instance=ExtResource("3_vigtw")]
+position = Vector2(407.99994, -193.00005)
+script = ExtResource("4_xv6sr")
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(99.000015, -2716)
+scale = Vector2(0.99999994, 0.99999994)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(1182, -147)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D"]
+self_modulate = Color(0.4506483, 0.4506483, 0.45064825, 1)
+position = Vector2(924, 96)
+mesh = SubResource("QuadMesh_koesc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(924, 96)
+shape = SubResource("RectangleShape2D_on2es")
+
+[node name="STAIRCASE" parent="." instance=ExtResource("5_dxmx1")]
+position = Vector2(308, 575)
+
+[node name="DOOR" type="StaticBody2D" parent="."]
+position = Vector2(30, 6)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="DOOR"]
+position = Vector2(434, -1725.0001)
+scale = Vector2(1800, 1601.9999)
+mesh = SubResource("QuadMesh_opyph")
+texture = ExtResource("6_iapc8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DOOR"]
+position = Vector2(346, -1821.4999)
+scale = Vector2(80, 80)
+shape = SubResource("RectangleShape2D_vigtw")
+
+[node name="Shelves5" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(-569, -17.999985)
+rotation = 1.5707964
+scale = Vector2(0.7, 0.7)
+
+[node name="Shelves" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(361, -818)
+
+[node name="Shelves2" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(1461, -1718)
+rotation = 1.5707964
+
+[node name="Shelves3" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(2200, -1533)
+rotation = 1.5707964
+
+[node name="Shelves4" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(361, 775)
+
+[node name="Shelves6" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(1300, 775)
+
+[node name="Shelves7" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(2200, -125)
+rotation = 1.5707964
+
+[node name="Shelves8" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(-536, -1718)
+rotation = 1.5707964
+
+[node name="Shelves9" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(408, -2618)
+
+[node name="Shelves10" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(3100, -2564)
+
+[node name="Shelves11" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(4763, -2564)
+
+[node name="Shelves12" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(5663, -1467)
+rotation = 1.5707964
+scale = Vector2(-1, 1)
+
+[node name="Shelves13" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(5663, -130)
+rotation = -1.5707963
+scale = Vector2(1, -1)
+
+[node name="Shelves14" parent="." instance=ExtResource("7_jxo6x")]
+position = Vector2(-491, 475)
+rotation = 3.1415927
+scale = Vector2(1, -1)
+
+[node name="grater" type="StaticBody2D" parent="."]
+position = Vector2(3128, -3502)
+rotation = -1.5707963
+scale = Vector2(1, -1)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="grater"]
+position = Vector2(-660, 198.99995)
+rotation = 4.712389
+scale = Vector2(1000, 1000)
+mesh = SubResource("QuadMesh_k120l")
+texture = ExtResource("9_jxo6x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="grater"]
+position = Vector2(-662, 321.5)
+scale = Vector2(75, 75)
+shape = SubResource("RectangleShape2D_jxo6x")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="grater"]
+position = Vector2(-354, 306.99994)
+scale = Vector2(10, 10)
+shape = SubResource("CircleShape2D_mmwut")
+
+[node name="WorldBoundary" type="Area2D" parent="."]
+position = Vector2(-34, -428)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBoundary"]
+position = Vector2(-2092.9998, 924.0002)
+scale = Vector2(40, 40)
+shape = SubResource("WorldBoundaryShape2D_jxo6x")
+
+[node name="Spawn" type="Area2D" parent="."]
+position = Vector2(589, -412)
+script = ExtResource("8_xv6sr")
+
+[node name="Vishnu" type="MeshInstance2D" parent="Spawn"]
+position = Vector2(10247, -1891.0002)
+rotation = 3.1415927
+scale = Vector2(-300, 300)
+mesh = SubResource("QuadMesh_iapc8")
+texture = ExtResource("11_k120l")
+script = SubResource("GDScript_iapc8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spawn"]
+position = Vector2(2209, -3061)
+shape = SubResource("CircleShape2D_vigtw")
+
+[node name="Debuffer" type="Area2D" parent="."]
+script = ExtResource("10_iapc8")
+
+[node name="Debuffer" type="CollisionShape2D" parent="Debuffer"]
+position = Vector2(10716, -2262)
+scale = Vector2(10, 10)
+shape = SubResource("CircleShape2D_dxmx1")
+script = SubResource("GDScript_dxmx1")
+
+[node name="fridge" type="StaticBody2D" parent="."]
+position = Vector2(-1742, -651)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="fridge"]
+position = Vector2(-272, -108)
+rotation = 3.1415927
+scale = Vector2(4000, 4000)
+mesh = SubResource("QuadMesh_6hjyn")
+texture = ExtResource("13_mmwut")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="fridge"]
+position = Vector2(-271, -211.99994)
+scale = Vector2(100, 100)
+shape = SubResource("RectangleShape2D_k120l")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="fridge"]
+position = Vector2(-272.99988, -2075.5)
+scale = Vector2(100, 100)
+shape = SubResource("RectangleShape2D_6hjyn")
+
+[node name="floor" parent="." instance=ExtResource("14_mmwut")]
+position = Vector2(-2498, 1784)
+
+[node name="floor2" parent="." instance=ExtResource("14_mmwut")]
+position = Vector2(-3807, -8140)
+rotation = 1.5707964
+
+[node name="Area2D5" parent="." instance=ExtResource("15_k120l")]
+position = Vector2(5865, -2798)
+
+[node name="Area2D3" parent="." instance=ExtResource("15_k120l")]
+position = Vector2(4718, -2797)
+
+[node name="Area2D2" parent="." instance=ExtResource("15_k120l")]
+visible = false
+position = Vector2(4148, -2797)
+
+[node name="Area2D" parent="." instance=ExtResource("15_k120l")]
+position = Vector2(3576, -2797)
+
+[node name="Area2D4" parent="." instance=ExtResource("15_k120l")]
+position = Vector2(5295, -2799)
+
+[node name="Platform" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(3832, -3305)
+
+[node name="Platform2" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(4697, -3420)
+
+[node name="Platform6" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(16877, -2126)
+
+[node name="Platform5" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(17600, -2944)
+
+[node name="Platform3" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(5602, -3563)
+
+[node name="floor3" parent="." instance=ExtResource("14_mmwut")]
+position = Vector2(5809, -2456)
+rotation = 1.5707964
+
+[node name="floor4" parent="." instance=ExtResource("14_mmwut")]
+position = Vector2(7102, -2712)
+rotation = 1.5707964
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="."]
+position = Vector2(8820, -816)
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(9288, -3265)
+shape = SubResource("RectangleShape2D_8b1tg")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(8708, 387)
+shape = SubResource("RectangleShape2D_8b1tg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(-19, 1554)
+shape = SubResource("RectangleShape2D_8b1tg")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(1890.25, 207)
+shape = SubResource("RectangleShape2D_54vuk")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(5408.75, -351)
+shape = SubResource("RectangleShape2D_fjb2l")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(3157.375, 238)
+shape = SubResource("RectangleShape2D_ixxdk")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(8249, -599)
+shape = SubResource("RectangleShape2D_55mrw")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(7663, -2719.5)
+shape = SubResource("RectangleShape2D_kgs54")
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(6205, -2805)
+scale = Vector2(5, 5)
+shape = SubResource("RectangleShape2D_fecja")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(4739.5, -3552.5)
+shape = SubResource("RectangleShape2D_sheoj")
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(5842.5, -5892.5)
+shape = SubResource("RectangleShape2D_bgvm5")
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(7303, -5659)
+shape = SubResource("RectangleShape2D_nx4o4")
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(7992, -6193)
+shape = SubResource("RectangleShape2D_nx4o4")
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(8996, -6370)
+shape = SubResource("RectangleShape2D_nx4o4")
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(9810.25, -6089.75)
+shape = SubResource("RectangleShape2D_r4vmp")
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="StaticBody2D2"]
+position = Vector2(6383, -3566)
+shape = SubResource("RectangleShape2D_vf84a")
+
+[node name="Platform13" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(17319, -3279)
+
+[node name="Platform4" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(9407, -1673)
+
+[node name="Platform7" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(15315, -4335)
+
+[node name="Platform8" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(15514, -4085)
+
+[node name="Platform9" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(14591, -4920)
+
+[node name="Platform10" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(14799, -5234)
+
+[node name="Platform11" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(14520, -5557)
+
+[node name="Platform12" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(14312, -5826)
+
+[node name="Platform14" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(14126, -6084)
+
+[node name="Platform15" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(13970, -6369)
+
+[node name="Platform16" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(14092, -6608)
+
+[node name="Platform17" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(15296, -6949)
+
+[node name="Platform18" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(15725, -7141)
+
+[node name="Platform19" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(16474, -7703)
+
+[node name="Platform20" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(17269, -8132)
+
+[node name="Platform21" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(19428, -6358)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="."]
+offset_left = 21792.002
+offset_top = -8405.001
+offset_right = 22142.502
+offset_bottom = -8153.301
+scale = Vector2(10, 10)
+text = "The End!
+Thanks for playing 
+(pls jump) 
+Maybe the real sacrifice was the sanity I (the sole programmer) lost along the way"
+
+[node name="Platform22" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(19998, -6416)
+
+[node name="Platform23" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(20511, -6571)
+
+[node name="Area2D6" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D6"]
+position = Vector2(22722, -2466)
+shape = SubResource("RectangleShape2D_010h7")
+
+[node name="Platform24" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(21001, -6730)
+
+[node name="Platform25" parent="." instance=ExtResource("16_6hjyn")]
+position = Vector2(21471, -6961)
+
+[node name="WasdOrArrowKeysToMove" type="Sprite2D" parent="."]
+position = Vector2(-237, -474)
+scale = Vector2(0.50683594, 0.4736328)
+texture = ExtResource("18_8b1tg")
+
+[node name="SpaceToJump" type="Sprite2D" parent="."]
+position = Vector2(-173, 96.999985)
+scale = Vector2(0.61035156, 0.6777344)
+texture = ExtResource("19_fjb2l")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("20_ixxdk")
+volume_db = 1.3
+autoplay = true
+playback_type = 1
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="."]
+self_modulate = Color(0, 0, 0, 1)
+offset_left = 11251.0
+offset_top = -3043.0
+offset_right = 11419.1
+offset_bottom = -2956.8
+scale = Vector2(10, 10)
+text = "Sacrifice Speed and jump for a checkpoint"
+
+[connection signal="body_entered" from="WorldBoundary" to="." method="_on_boundary_body_entered"]
+[connection signal="body_entered" from="WorldBoundary" to="player" method="_on_world_boundary_body_entered"]
+[connection signal="body_entered" from="WorldBoundary" to="WorldBoundary" method="_on_body_entered"]
+[connection signal="body_entered" from="Spawn" to="." method="_on_checkpoint_body_entered"]
+[connection signal="body_entered" from="Spawn" to="player" method="_on_checkpoint_body_entered"]
+[connection signal="body_entered" from="Spawn" to="Spawn/Vishnu" method="_on_spawn_body_entered"]
+[connection signal="body_entered" from="Debuffer" to="player" method="_on_debuffer_body_entered"]
+[connection signal="body_entered" from="Debuffer" to="Debuffer" method="_on_body_entered"]
+[connection signal="body_entered" from="Debuffer" to="Debuffer/Debuffer" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D5" to="player" method="_on_area_2d_5_body_entered"]
+[connection signal="body_entered" from="Area2D3" to="player" method="_on_area_2d_3_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="player" method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="Area2D" to="player" method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D4" to="player" method="_on_area_2d_4_body_entered"]
+[connection signal="body_entered" from="Area2D6" to="player" method="_on_area_2d_6_body_entered"]

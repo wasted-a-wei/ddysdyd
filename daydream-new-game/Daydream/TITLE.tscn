@@ -1,0 +1,35 @@
+[gd_scene load_steps=5 format=3 uid="uid://cekiofewrbmb2"]
+
+[ext_resource type="Script" uid="uid://dpiiltoutip13" path="res://Daydream/button.gd" id="1_mxryt"]
+[ext_resource type="Texture2D" uid="uid://cex3y2f43qci2" path="res://Sprites/brick wall sprite.webp" id="1_sjmvp"]
+[ext_resource type="Texture2D" uid="uid://bmexroox3jia4" path="res://Sprites/Wing It title screen.png" id="1_xcuv5"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_ps1hb"]
+
+[node name="TITLE screen" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D"]
+position = Vector2(915.00006, 524)
+scale = Vector2(2000, 1568.5)
+mesh = SubResource("QuadMesh_ps1hb")
+texture = ExtResource("1_sjmvp")
+
+[node name="WingItTitleScreen" type="Sprite2D" parent="."]
+position = Vector2(834.99994, 512)
+scale = Vector2(0.67578125, 0.49951172)
+texture = ExtResource("1_xcuv5")
+
+[node name="StartButton" type="Button" parent="."]
+offset_left = 417.0
+offset_top = 662.0
+offset_right = 477.75
+offset_bottom = 696.5
+scale = Vector2(3, 3)
+text = "PLAY!"
+script = ExtResource("1_mxryt")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="."]
+
+[connection signal="pressed" from="StartButton" to="StartButton" method="_on_pressed"]

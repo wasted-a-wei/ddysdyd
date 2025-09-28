@@ -1,0 +1,1243 @@
+[gd_scene load_steps=3 format=3 uid="uid://bt6ivcplslp04"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_wlqqn"]
+size = Vector2(600, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rpqhs"]
+size = Vector2(200, 100)
+
+[node name="STAIRCASE" type="Node2D"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+
+[node name="Platform1" type="StaticBody2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(245, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(45, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(145, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(345, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(306, -300)
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D3" type="Node2D" parent="Node2D/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(345, -447)
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D/Platform6/Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D3/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D3/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D/Platform6/Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D3/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D3/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D/Platform6/Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D3/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D3/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D/Platform6/Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D3/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D3/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D/Platform6/Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D3/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D3/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D8" type="Node2D" parent="Node2D/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(1342.0001, -547)
+rotation = 3.1415927
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D/Platform6/Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D/Platform6/Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D8/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D8/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D/Platform6/Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D8/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D8/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D/Platform6/Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D/Platform6/Node2D8/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/Platform6/Node2D8/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D2" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(999, -100)
+rotation = 3.1415927
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D2/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D2/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D2/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D2/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D2/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D2/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D2/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D3" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(599, -599)
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D3/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D3/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D3/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D3/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D3/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D3/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D3/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D3/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D3/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D3/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D3/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D3/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D4" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(1299, -400)
+rotation = 3.1415927
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D4/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D4/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D4/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D4/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D4/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D4/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D4/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D4/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D4/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D4/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D4/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D4/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D5" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(799, 0)
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D5/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D5/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D5/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D5/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D5/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D5/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D5/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D5/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D5/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D5/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D5/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D5/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D6" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(1692, -200)
+rotation = 3.1415927
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D6/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D6/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D6/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D6/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D6/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D6/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D6/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D6/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D6/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D6/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D6/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D6/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D7" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(1193, -400)
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D7/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D7/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D7/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D7/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D7/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D7/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D7/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D7/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D7/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D7/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D7/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D7/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D8" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(1596, -699)
+rotation = 3.1415927
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D8/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D8/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D8/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D8/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D8/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D8/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D8/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D8/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D8/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D8/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D8/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D8/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D9" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(1392, 0)
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D9"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D9/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D9/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D9"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D9/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D9/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D9"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(44, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D9/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D9/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D9"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D9/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D9/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D9"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D9/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D9/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D9"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D9/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D9/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D10" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(2289, -200)
+rotation = 3.1415927
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D10"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(342, -52.00004)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D10/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D10/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D10"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D10/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D10/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Node2D11" type="Node2D" parent="."]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(2086, -600)
+rotation = 3.1415927
+
+[node name="Platform1" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(244, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform1"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform2" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(444, 48)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform2"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform3" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(136.99997, -252)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform3"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform4" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(143, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform4"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform5" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(343, -52)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform5"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform6" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(243, -152)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform6"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform7" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(334.00003, 146.99998)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform7"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")
+
+[node name="Platform8" type="StaticBody2D" parent="Node2D11"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(238.00003, 247)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Node2D11/Platform8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56, 2)
+scale = Vector2(0.33400002, 1)
+mesh = SubResource("QuadMesh_wlqqn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D11/Platform8"]
+self_modulate = Color(0.35668403, 0.55572194, 0.5498552, 1)
+position = Vector2(56.25, 2)
+shape = SubResource("RectangleShape2D_rpqhs")

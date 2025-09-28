@@ -1,0 +1,29 @@
+[gd_scene load_steps=5 format=3 uid="uid://b57cgbmr8xhb"]
+
+[ext_resource type="Texture2D" uid="uid://dfbjugdwfcodj" path="res://Sprites/Nails sprite.png" id="1_0g0oc"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_dellv"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_jdnao"]
+b = Vector2(0, 42.333332)
+
+[sub_resource type="QuadMesh" id="QuadMesh_ux16b"]
+
+[node name="Nails_Spikes" type="Node2D"]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+physics_material_override = SubResource("PhysicsMaterial_dellv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-5, -97)
+scale = Vector2(9, 9)
+shape = SubResource("SegmentShape2D_jdnao")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D"]
+self_modulate = Color(0.121583216, 0.13761124, 0.13222766, 1)
+position = Vector2(3.9999974, 101.000015)
+rotation = 0.33161256
+scale = Vector2(600, 600)
+mesh = SubResource("QuadMesh_ux16b")
+texture = ExtResource("1_0g0oc")

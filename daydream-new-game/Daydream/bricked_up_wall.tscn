@@ -1,0 +1,23 @@
+[gd_scene load_steps=3 format=3 uid="uid://busdccl81etry"]
+
+[ext_resource type="Texture2D" uid="uid://cex3y2f43qci2" path="res://Sprites/brick wall sprite.webp" id="1_a8m8n"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_12qw4"]
+
+[node name="bricked up wall" type="Node2D"]
+position = Vector2(-621, -748)
+scale = Vector2(1.5, 1.5)
+
+[node name="Node2D" type="Node2D" parent="."]
+
+[node name="Node2D2" type="Node2D" parent="."]
+position = Vector2(-2001, -2000)
+
+[node name="MeshInstance2D3" type="MeshInstance2D" parent="Node2D2"]
+position = Vector2(5118, 514)
+scale = Vector2(4000, 4000)
+mesh = SubResource("QuadMesh_12qw4")
+texture = ExtResource("1_a8m8n")
+
+[node name="Node2D3" type="Node2D" parent="."]
+position = Vector2(-2, -2000)

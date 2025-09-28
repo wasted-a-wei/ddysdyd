@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://dp3iixo6bi1br"]
+
+[ext_resource type="Texture2D" uid="uid://bdtwu3ak46vve" path="res://Sprites/planks.webp" id="1_ggqgq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pdbim"]
+size = Vector2(100, 10)
+
+[sub_resource type="QuadMesh" id="QuadMesh_t10qk"]
+
+[node name="Shelves" type="Node2D"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+scale = Vector2(100, 100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1.9073486e-08, -2.3841857e-09)
+scale = Vector2(0.2, 0.2)
+shape = SubResource("RectangleShape2D_pdbim")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D"]
+position = Vector2(0, -2.7939677e-09)
+scale = Vector2(20, 2)
+mesh = SubResource("QuadMesh_t10qk")
+texture = ExtResource("1_ggqgq")

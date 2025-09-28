@@ -1,0 +1,125 @@
+[gd_scene load_steps=12 format=3 uid="uid://chh6ge3nd0occ"]
+
+[ext_resource type="PackedScene" uid="uid://busdccl81etry" path="res://Daydream/bricked_up_wall.tscn" id="1_30vlt"]
+[ext_resource type="PackedScene" uid="uid://b57cgbmr8xhb" path="res://Daydream/spike.tscn" id="2_inbjl"]
+[ext_resource type="PackedScene" uid="uid://b0vyajfagc3qy" path="res://Daydream/player.tscn" id="3_to6by"]
+[ext_resource type="Script" uid="uid://cmc0o43xm3mdc" path="res://Daydream/player.gd" id="4_2ygag"]
+[ext_resource type="PackedScene" uid="uid://bt6ivcplslp04" path="res://Daydream/staircase.tscn" id="5_q4621"]
+[ext_resource type="Texture2D" uid="uid://bd8cj8av68ikv" path="res://Sprites/images.png" id="6_x2p37"]
+[ext_resource type="PackedScene" uid="uid://dp3iixo6bi1br" path="res://Daydream/shelves.tscn" id="7_5y47g"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_koesc"]
+size = Vector2(100, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_on2es"]
+size = Vector2(100, 100)
+
+[sub_resource type="QuadMesh" id="QuadMesh_opyph"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vigtw"]
+size = Vector2(25.375, 25.2625)
+
+[node name="World" type="Node2D"]
+position = Vector2(11, 3)
+
+[node name="bricked up wall3" parent="." instance=ExtResource("1_30vlt")]
+position = Vector2(3059, 1559)
+
+[node name="bricked up wall" parent="." instance=ExtResource("1_30vlt")]
+position = Vector2(-2940, 1559)
+
+[node name="bricked up wall2" parent="." instance=ExtResource("1_30vlt")]
+position = Vector2(-2655, -2433)
+
+[node name="bricked up wall4" parent="." instance=ExtResource("1_30vlt")]
+position = Vector2(-8080, -274)
+
+[node name="Nails_Spikes" parent="." instance=ExtResource("2_inbjl")]
+position = Vector2(1763, -1311)
+rotation = 1.5707964
+
+[node name="Nails_Spikes2" parent="." instance=ExtResource("2_inbjl")]
+position = Vector2(1925, -1745)
+rotation = -1.5707964
+
+[node name="Nails_Spikes3" parent="." instance=ExtResource("2_inbjl")]
+position = Vector2(1875, -1031)
+rotation = -1.5707964
+
+[node name="Nails_Spikes4" parent="." instance=ExtResource("2_inbjl")]
+position = Vector2(1755, -2126)
+rotation = 1.5707964
+
+[node name="Nails_Spikes5" parent="." instance=ExtResource("2_inbjl")]
+position = Vector2(1632, -752)
+rotation = 1.5707964
+
+[node name="Nails_Spikes6" parent="." instance=ExtResource("2_inbjl")]
+position = Vector2(1942, -2495)
+rotation = -1.5707964
+
+[node name="Player" parent="." instance=ExtResource("3_to6by")]
+position = Vector2(1037, -237)
+script = ExtResource("4_2ygag")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Player"]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(1182, -147)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="StaticBody2D"]
+self_modulate = Color(0.4506483, 0.4506483, 0.45064825, 1)
+position = Vector2(924, 96)
+mesh = SubResource("QuadMesh_koesc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(924, 96)
+shape = SubResource("RectangleShape2D_on2es")
+
+[node name="STAIRCASE" parent="." instance=ExtResource("5_q4621")]
+position = Vector2(308, 575)
+
+[node name="DOOR" type="StaticBody2D" parent="."]
+position = Vector2(30, 6)
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="DOOR"]
+position = Vector2(434, -1824.0002)
+scale = Vector2(1800, 1800)
+mesh = SubResource("QuadMesh_opyph")
+texture = ExtResource("6_x2p37")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DOOR"]
+visible = false
+position = Vector2(346, -1936.5)
+scale = Vector2(80, 80)
+shape = SubResource("RectangleShape2D_vigtw")
+
+[node name="Shelves5" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(-569, -17.999985)
+rotation = 1.5707964
+scale = Vector2(0.7, 0.7)
+
+[node name="Shelves" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(361, -818)
+
+[node name="Shelves2" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(1461, -1718)
+rotation = 1.5707964
+
+[node name="Shelves3" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(2200, -1533)
+rotation = 1.5707964
+
+[node name="Shelves4" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(361, 775)
+
+[node name="Shelves6" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(1300, 775)
+
+[node name="Shelves7" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(2200, -125)
+rotation = 1.5707964
+
+[node name="Shelves8" parent="." instance=ExtResource("7_5y47g")]
+position = Vector2(-536, -1718)
+rotation = 1.5707964
